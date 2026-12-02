@@ -1,0 +1,10 @@
+syntax = "proto3";
+package communicator_objects;
+
+import "communicator_objects/resolution_proto.proto";
+
+enum SpaceTypeProto {
+  discrete = 0;
+  continuous = 1;
+}
+

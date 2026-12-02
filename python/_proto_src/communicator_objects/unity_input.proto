@@ -1,0 +1,12 @@
+syntax = "proto3";
+package communicator_objects;
+
+import "communicator_objects/unity_rl_input.proto";
+import "communicator_objects/unity_rl_initialization_input.proto";
+
+message UnityInput {
+  UnityRLInput rl_input = 1;
+  UnityRLInitializationInput rl_initialization_input = 2;
+  int32 custom_data_input = 3;
+}
+

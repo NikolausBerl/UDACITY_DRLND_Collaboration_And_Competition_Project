@@ -1,0 +1,8 @@
+syntax = "proto3";
+package communicator_objects;
+
+import "communicator_objects/unity_message.proto";
+
+service UnityToExternal {
+  rpc Exchange (UnityMessage) returns (UnityMessage) {}
+}

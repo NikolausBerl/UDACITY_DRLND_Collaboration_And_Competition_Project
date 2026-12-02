@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+Tennis_Windows_x86_64/
+Tennis_Windows_x86/
+Tennis_Linux*/
+Tennis.app/
+unity-environment.log

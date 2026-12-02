@@ -1,0 +1,14 @@
+syntax = "proto3";
+package communicator_objects;
+
+import "communicator_objects/brain_parameters_proto.proto";
+import "communicator_objects/environment_parameters_proto.proto";
+
+message UnityRLInitializationOutput {
+  string name = 1;
+  string version = 2;
+  string log_path = 3;
+  repeated BrainParametersProto brain_parameters = 5;
+  EnvironmentParametersProto environment_parameters = 6;
+}
+

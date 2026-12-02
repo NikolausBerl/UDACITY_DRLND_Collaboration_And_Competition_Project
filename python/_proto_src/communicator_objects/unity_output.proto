@@ -1,0 +1,12 @@
+syntax = "proto3";
+package communicator_objects;
+
+import "communicator_objects/unity_rl_output.proto";
+import "communicator_objects/unity_rl_initialization_output.proto";
+
+message UnityOutput {
+  UnityRLOutput rl_output = 1;
+  UnityRLInitializationOutput rl_initialization_output = 2;
+  string custom_data_output = 3;
+}
+

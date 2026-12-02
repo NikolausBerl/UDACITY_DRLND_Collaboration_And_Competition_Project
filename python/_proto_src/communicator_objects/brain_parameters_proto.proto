@@ -1,0 +1,19 @@
+syntax = "proto3";
+package communicator_objects;
+
+import "communicator_objects/resolution_proto.proto";
+import "communicator_objects/brain_type_proto.proto";
+import "communicator_objects/space_type_proto.proto";
+
+message BrainParametersProto {
+  int32 vector_observation_size = 1;
+  int32 num_stacked_vector_observations = 2;
+  int32 vector_action_size = 3;
+  repeated ResolutionProto camera_resolutions = 4;
+  repeated string vector_action_descriptions = 5;
+  SpaceTypeProto vector_action_space_type = 6;
+  SpaceTypeProto vector_observation_space_type = 7;
+  string brain_name = 8;
+  BrainTypeProto brain_type = 9;
+}
+

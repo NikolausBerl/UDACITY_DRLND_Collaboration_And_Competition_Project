@@ -4,6 +4,9 @@
 ### Project 3: Collaboration and Competition
 (realized with MADDPG-Algorithm)
 
+> **Aktualisierung (02.12.2026): Mit KI-Agent wieder lauffähig gemacht.**
+> *(Modernisiert für Python 3.12+, PyTorch 2.x, NumPy 2.x, Protobuf 4–7 und reines Python-gRPC via `grpclib`.)*
+
 [//]: # (Image References)
 
 ### Introduction
@@ -26,7 +29,21 @@ The environment is considered solved, when the average (over 100 episodes) of th
 
 #### Installation & requirements
 
-#### 1.) Installing the python Environment:
+> **Updated for Python 3.12+ (Windows / Linux / macOS):**
+> This project now includes a modernized `unityagents` (API-4) interface in `./python` compatible with Python 3.12+, PyTorch 2.x, NumPy 2.x, Protobuf 4–7, and pure-Python gRPC (`grpclib`).
+>
+> **Quickstart (Windows PowerShell – funktioniert nach `git clone` in jedem beliebigen Verzeichnis):**
+> ```powershell
+> python -m venv .venv
+> .\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+> .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+> # Lädt bei Bedarf automatisch Tennis_Windows_x86_64 herunter und startet das 3D-Spiel:
+> .\.venv\Scripts\python.exe play_tennis.py --level 3 --episodes 5
+> # Oder Jupyter Notebook starten:
+> .\.venv\Scripts\python.exe -m notebook
+> ```
+
+#### 1.) Legacy Installation Instructions (Original Udacity Setup):
 
 Please Follow the Instruction of the Udacity-DRLN-Repository: [click here](https://github.com/udacity/deep-reinforcement-learning#dependencies)
 

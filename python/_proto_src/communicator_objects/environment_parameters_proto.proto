@@ -1,0 +1,7 @@
+syntax = "proto3";
+package communicator_objects;
+
+message EnvironmentParametersProto {
+  map<string, float> float_parameters = 1;
+}
+
